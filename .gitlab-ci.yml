@@ -6,7 +6,9 @@ variables:
 
 run_hexdrop:
   stage: run
-  image: ubuntu:26.04
+  image:
+    name: ubuntu:26.04
+    pull_policy: if-not-present
 
   # Schedule + manual (web UI) only; do not run on every push
   rules:
